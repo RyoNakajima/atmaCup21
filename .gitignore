@@ -1,0 +1,5 @@
+submission_*.csv
+evaluation_result_*.yaml
+高得点だったプロンプト.md
+atmaCup21__sample_submission.csv
+.env
